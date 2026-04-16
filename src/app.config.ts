@@ -4,8 +4,8 @@ export default defineAppConfig({
   ],
   window: {
     backgroundTextStyle: 'light',
-    navigationBarBackgroundColor: '#fff',
-    navigationBarTitleText: 'WeChat',
+    navigationBarBackgroundColor: '#ffffff',
+    navigationBarTitleText: 'MBTI 文字分析',
     navigationBarTextStyle: 'black'
   }
 })

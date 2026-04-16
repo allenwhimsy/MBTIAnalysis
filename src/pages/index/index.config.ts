@@ -1,3 +1,5 @@
 export default definePageConfig({
-  navigationBarTitleText: '首页'
+  navigationBarTitleText: 'MBTI 文字分析',
+  navigationBarBackgroundColor: '#ffffff',
+  backgroundColor: '#f8f5ff',
 })
